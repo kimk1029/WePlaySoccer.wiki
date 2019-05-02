@@ -1,1 +1,1 @@
-----WePlaySoccer - FrontEnd - Wiki
+-WePlaySoccer - FrontEnd - Wiki
