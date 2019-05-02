@@ -1,0 +1,1 @@
+`npm install react-native-kakao-logins --save`
